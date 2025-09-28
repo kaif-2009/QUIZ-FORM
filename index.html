@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HTML Basics Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>HTML Basics — Quick Quiz</h1>
+    <p class="lead">Test your knowledge of basic HTML. Choose the best answer for each question and click <strong>Submit</strong>.</p>
+
+    <form id="quizForm" autocomplete="off" novalidate>
+      <!-- Question 1: single choice -->
+      <section class="question" data-answer="b" id="q1">
+        <strong>1. Which tag is used to create a paragraph in HTML?</strong>
+        <div>
+          <label class="option"><input type="radio" name="q1" value="a"> &lt;section&gt;</label>
+          <label class="option"><input type="radio" name="q1" value="b"> &lt;p&gt;</label>
+          <label class="option"><input type="radio" name="q1" value="c"> &lt;para&gt;</label>
+        </div>
+      </section>
+
+      <!-- Question 2: single choice -->
+      <section class="question" data-answer="c" id="q2">
+        <strong>2. Which attribute is used to provide alternative text for an image?</strong>
+        <div>
+          <label class="option"><input type="radio" name="q2" value="a"> src</label>
+          <label class="option"><input type="radio" name="q2" value="b"> title</label>
+          <label class="option"><input type="radio" name="q2" value="c"> alt</label>
+        </div>
+      </section>
+
+      <!-- Question 3: multiple answers allowed (checkbox) -->
+      <section class="question" data-answer="ac" id="q3">
+        <strong>3. Which tags are considered heading tags? (Select all that apply)</strong>
+        <div>
+          <label class="option"><input type="checkbox" name="q3" value="a"> &lt;h1&gt;</label>
+          <label class="option"><input type="checkbox" name="q3" value="b"> &lt;div&gt;</label>
+          <label class="option"><input type="checkbox" name="q3" value="c"> &lt;h3&gt;</label>
+          <label class="option"><input type="checkbox" name="q3" value="d"> &lt;span&gt;</label>
+        </div>
+        <small class="hint">(More than one answer may be correct.)</small>
+      </section>
+
+      <!-- Question 4: short text answer -->
+      <section class="question" data-answer="hypertext markup language" id="q4">
+        <strong>4. What does HTML stand for? (Type your answer)</strong>
+        <div>
+          <input type="text" name="q4" placeholder="Your answer" style="width:100%;padding:0.5rem;border-radius:6px;border:1px solid #e6eef8;margin-top:0.5rem">
+        </div>
+      </section>
+
+      <!-- Question 5: single choice -->
+      <section class="question" data-answer="a" id="q5">
+        <strong>5. Which tag is used to create a clickable link?</strong>
+        <div>
+          <label class="option"><input type="radio" name="q5" value="a"> &lt;a&gt;</label>
+          <label class="option"><input type="radio" name="q5" value="b"> &lt;link&gt;</label>
+          <label class="option"><input type="radio" name="q5" value="c"> &lt;href&gt;</label>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button type="button" id="submit">Submit</button>
+        <button type="button" id="reset">Reset</button>
+      </div>
+
+      <div id="resultArea" aria-live="polite"></div>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
